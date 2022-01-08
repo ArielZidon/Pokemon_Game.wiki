@@ -5,7 +5,3 @@
 # Explanation:
 
 
-# Our scores:
-
-
-# Computer specifications:
